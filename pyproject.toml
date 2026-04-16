@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "healthcare-data-mcp"
+name = "iflow-mcp_ajhcs_healthcare-data-mcp"
 version = "0.1.0"
 description = "MCP servers for public healthcare facility data, service areas, demographics, and quality metrics"
 readme = "README.md"
